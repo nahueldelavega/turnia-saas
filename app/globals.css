@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Tokens de diseño Turnia.
+  Naming estilo shadcn/ui (background, foreground, card, primary...) en formato
+  "R G B" para usar rgb(var(--x) / <alpha-value>) desde Tailwind.
+  El chasis es consistente; cada data-theme cambia el ACENTO del vertical, así
+  el producto se siente hecho a medida para cada rubro (idea de Nahuel).
+*/
+
+:root {
+  /* Turnia · neutro (landing / fallback) */
+  --background: 248 250 252;
+  --foreground: 15 23 42;
+
+  --card: 255 255 255;
+  --card-foreground: 15 23 42;
+
+  --popover: 255 255 255;
+  --popover-foreground: 15 23 42;
+
+  --primary: 13 148 136;
+  --primary-foreground: 255 255 255;
+
+  --secondary: 241 245 249;
+  --secondary-foreground: 15 23 42;
+
+  --muted: 241 245 249;
+  --muted-foreground: 100 116 139;
+
+  --accent: 236 254 250;
+  --accent-foreground: 17 94 89;
+
+  --destructive: 220 38 38;
+  --destructive-foreground: 255 255 255;
+
+  --border: 226 232 240;
+  --input: 226 232 240;
+  --ring: 13 148 136;
+
+  --radius: 0.6rem;
+}
+
+/* Vertical KINE — sobrio, clínico, confiable (teal/azul) */
+[data-theme="kine"] {
+  --background: 247 250 252;
+  --foreground: 13 32 43;
+
+  --card: 255 255 255;
+  --card-foreground: 13 32 43;
+
+  --popover: 255 255 255;
+  --popover-foreground: 13 32 43;
+
+  --primary: 13 110 130;
+  --primary-foreground: 255 255 255;
+
+  --secondary: 236 244 247;
+  --secondary-foreground: 13 32 43;
+
+  --muted: 236 244 247;
+  --muted-foreground: 71 95 110;
+
+  --accent: 224 242 247;
+  --accent-foreground: 13 78 95;
+
+  --destructive: 200 50 50;
+  --destructive-foreground: 255 255 255;
+
+  --border: 214 232 238;
+  --input: 214 232 238;
+  --ring: 13 110 130;
+
+  --radius: 0.5rem;
+}
+
+/* Vertical ESTÉTICA — cálido, femenino, premium (terracota/rosa) */
+[data-theme="estetica"] {
+  --background: 253 247 246;
+  --foreground: 48 28 32;
+
+  --card: 255 255 255;
+  --card-foreground: 48 28 32;
+
+  --popover: 255 255 255;
+  --popover-foreground: 48 28 32;
+
+  --primary: 188 104 99;
+  --primary-foreground: 255 255 255;
+
+  --secondary: 249 237 235;
+  --secondary-foreground: 48 28 32;
+
+  --muted: 249 237 235;
+  --muted-foreground: 134 100 100;
+
+  --accent: 250 235 232;
+  --accent-foreground: 140 70 65;
+
+  --destructive: 200 60 60;
+  --destructive-foreground: 255 255 255;
+
+  --border: 244 224 222;
+  --input: 244 224 222;
+  --ring: 188 104 99;
+
+  --radius: 0.9rem;
+}
+
+* {
+  border-color: rgb(var(--border));
+}
+
+body {
+  background-color: rgb(var(--background));
+  color: rgb(var(--foreground));
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar sutil */
+@media (min-width: 768px) {
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: rgb(var(--border));
+    border-radius: 9999px;
+    border: 2px solid rgb(var(--background));
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
