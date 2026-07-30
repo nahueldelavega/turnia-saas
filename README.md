@@ -7,7 +7,7 @@ su suscripción, y adapta la interfaz al rubro.
 > **Demo pública** — versión anonimizada de un producto en desarrollo. El nombre, los
 > negocios, los pacientes y todos los datos de esta demo son ficticios.
 
-**▶ Probalo acá: [turnia-saas-production.up.railway.app](https://turnia-saas-production.up.railway.app)**
+**▶ Probalo acá: [turnia-app-production.up.railway.app](https://turnia-app-production.up.railway.app)**
 
 | Entrar como | URL | Usuario | Contraseña |
 |---|---|---|---|
